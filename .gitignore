@@ -1,0 +1,11 @@
+# Managed by SkillDock: only skills/ and skilldock.manifest.json are backed up
+*
+!.gitignore
+!skills/
+!skills/**
+!skilldock.manifest.json
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc

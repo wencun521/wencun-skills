@@ -1,0 +1,23 @@
+{
+  "generator": "skilldock/0.1.0",
+  "groups": [],
+  "schema": 1,
+  "skills": [
+    {
+      "group": "未分组",
+      "name": "agent-browser"
+    },
+    {
+      "group": "未分组",
+      "name": "design-mobile-apps"
+    },
+    {
+      "group": "未分组",
+      "name": "find-skills"
+    },
+    {
+      "group": "未分组",
+      "name": "logo-design"
+    }
+  ]
+}
